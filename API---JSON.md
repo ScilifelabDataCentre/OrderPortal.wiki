@@ -4,4 +4,4 @@ The pages having a link ![](../raw/master/orderportal/static/json.png) `JSON` ca
 
 The account to be used for API interactions must have its API key set. That key provides authentication for programmatic access to the API. Set it by checking the box in the account edit page.
 
-A sample script for downloading an order is available [try_api.py](../raw/master/orderportal/scripts/try_api.py).
+A sample script for downloading an order is available [try_api.py](../blob/master/orderportal/scripts/try_api.py).
