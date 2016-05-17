@@ -7,23 +7,8 @@
 3. Install the CouchDB system.
    1. Create the database within CouchDB to hold the data, e.g. `orderportal_ngi`
    2. If required, set account name and password for the CouchDB account to use. The configuration file must contain this information.
-4. Initialize the database and create the admin user.
+4. Initialize the database and create the first admin user.
 
     > `$ cd orderportal/scripts`  
     > `$ python init_database.py`  
     > `$ python create_admin.py`
-
-5. Load accounts from the old portal.
-
-    > `$ cd orderportal/ngi`  
-    > `$ python load_accounts.py`
-
-6. Load the orders from the old portal.
-   1. Login to portal, create the form, and load the form JSON file.
-   2. Load the orders.
-   3. Load the current status from Clarity LIMS.
-
-    > `$ cd orderportal/ngi`  
-    > `$ python load_orders.py`  
-    > `$ python load_clarity_projects.py`
-
