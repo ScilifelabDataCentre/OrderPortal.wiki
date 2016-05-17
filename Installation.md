@@ -12,3 +12,7 @@
     > `$ cd orderportal/scripts`  
     > `$ python init_database.py`  
     > `$ python create_admin.py`
+
+5. Set up autostart of tornado server on system boot. Two sample scripts are provided: [etcinitd_orderportal.conf](../raw/ngi/etcinitd_orderportal.conf) for SysV /etc/init.d, and [upstart_orderportal.conf](../raw/ngi/upstart_orderportal.conf) for Ubuntu upstart. Choose the relevant one and adjust to fit your system.
+
+6. Your outward-facing httpd system must be set up to do proxy forward to the tornado server. Follow the instructions for yous system.
