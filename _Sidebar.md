@@ -2,4 +2,5 @@
 * [Installation](Installation)
 * [Tutorial](Tutorial)
     * [Admin tutorial](Admin-tutorial)
+    * [API - JSON](API---JSON)
 * [Documentation](Documentation)
