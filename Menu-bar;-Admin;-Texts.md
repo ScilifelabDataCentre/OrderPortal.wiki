@@ -2,7 +2,7 @@
 
 The pages reached from the Texts pull-down menu are used to edit various texts in the OrderPortal system.
 
-When the system is initialized, the texts are read from the file given by the settings YAML file variable INITIAL_TEXTS_FILENAME. The texts are stored in the database, and can be edited by the admin.
+When the OrderPortal system is initialized during install using the script `init_database.py`, the texts are read from the file given by the settings YAML file variable INITIAL_TEXTS_FILENAME and stored in the database. From then on, the texts can be edited by the admins.
 
 All texts are formatted using Markdown before displayed, which allows including lists, images and links.
 
