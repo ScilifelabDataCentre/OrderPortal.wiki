@@ -1,3 +1,5 @@
+[Documentation](../Documentation)
+
 The pages reached from the Texts pull-down menu are used to edit various texts in the OrderPortal system.
 
 When the system is initialized, the texts are read from the file given by the settings YAML file variable INITIAL_TEXTS_FILENAME. The texts are stored in the database, and can be edited by the admin.
