@@ -1,4 +1,4 @@
-[Documentation](Documentation)
+[Documentation](Documentation) [Menu bar](Menu-bar); [Admin](Menu-bar;-Admin)
 
 The pages reached from the Texts pull-down menu are used to edit various texts in the OrderPortal system.
 
