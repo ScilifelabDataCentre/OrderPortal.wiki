@@ -6,3 +6,5 @@ Do the following to upgrade the OrderPortal system:
 1. Fetch the entire source code from this repo.
 2. Load any new CouchDB design documents that may have been defined using `scripts/load_designs.py`. This script just alters the index definitions in CouchDB. It does not change the database contents. It is therefore harmless to run.
 3. Restart the tornado app. This is required unless you are running in debug mode, in which case the tornado server notices that the source code has changed, and restarts itself.
+
+There is a page describing the [upgrade history](Upgrade-history) of the system.
