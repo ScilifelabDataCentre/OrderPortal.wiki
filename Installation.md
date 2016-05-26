@@ -17,3 +17,5 @@
 6. Set up autostart of tornado server on system boot. Two sample scripts are provided: [etcinitd_orderportal.conf](../blob/master/orderportal/ngi/etcinitd_orderportal.conf) for SysV /etc/init.d, and [upstart_orderportal.conf](../blob/master/orderportal/ngi/upstart_orderportal.conf) for Ubuntu upstart. Choose the relevant one and adjust to fit your system.
 
 7. Your outward-facing httpd system must be set up to do proxy forward to the tornado server. Follow the instructions for yous system.
+
+If you already have an instance of OrderPortal running, you may want to [upgrade using these instructions](Upgrading-the-system).
