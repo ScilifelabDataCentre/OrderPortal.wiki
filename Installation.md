@@ -18,4 +18,4 @@
 
 7. Your outward-facing httpd system must be set up to do proxy forward to the tornado server. Follow the instructions for yous system.
 
-If you already have an instance of OrderPortal running, you may want to [upgrade using these instructions](Upgrading-the-system).
+If you already have an instance of OrderPortal running, you may want to check the [upgrade history](Upgrade-history) and [upgrade using these instructions](Upgrading-the-system).
