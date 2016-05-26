@@ -1,5 +1,5 @@
 1. The OrderPortal distribution.
-   1. Download from GitHub.
+   1. Download from GitHub. The current release is [v2.3](https://github.com/pekrau/OrderPortal/releases/tag/v2.3).
    2. Place in a directory which is present in your Python path (or adjust the path).
    3. Create a settings file (YAML format) using the `example_settings.yaml` file as template. This file contains all site-specific configurations. If the server machine is called `tools`, call the file `tools.yaml` for simplicity, since the app will look for it by default. Otherwise you will have to specify the file name as a command-line option.
    4. Create a site subdirectory to contain logo image file, data settings files, etc. The settings file must be edited to point to the files.
