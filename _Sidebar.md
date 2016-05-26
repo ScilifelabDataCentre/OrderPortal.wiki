@@ -1,6 +1,7 @@
 * [Home](/pekrau/OrderPortal/wiki)
 * [Installation](Installation)
     * [Upgrading the system](Upgrading-the-system)
+    * [Upgrade history](Upgrade-history)
 * [Tutorial](Tutorial)
     * [Admin tutorial](Admin-tutorial)
     * [API - JSON](API---JSON)
