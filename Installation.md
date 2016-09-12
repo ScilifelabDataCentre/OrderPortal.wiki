@@ -26,10 +26,9 @@
 
 9. Start the tornado server, and restart the outward facing httpd server.
 
-10. Set up the cron jobs. There is one required cron job that looks for messages to send as email. The second cron job creates dumps of the entire database. This latter job is optional but recommended. Here is an example crontab file, adjust to your site:
-
->    PYTHONPATH=/home/nmi/OrderPortal
->    * * * * *   python2 /home/nmi/OrderPortal/orderportal/scripts/messenger.py >> /var/log/orderportal_nmi/messenger.log 2>&1
->    22 33 * * *   python2 /home/nmi/OrderPortal/orderportal/scripts/dump.py
+10. Set up the cron jobs. The first cron job is required. It looks for recently created messages to send as email; the app itself does not send emails. The second cron job creates dumps of the entire database. This latter job is optional but recommended. Here is an example crontab file, adjust to your site:
+    > `PYTHONPATH=/home/ngi/OrderPortal`  
+    > `* * * * *   python2 /home/ngi/OrderPortal/orderportal/scripts/messenger.py >> /var/log/orderportal_ngi/messenger.log 2>&1`  
+    > `22 33 * * *   python2 /home/ngi/OrderPortal/orderportal/scripts/dump.py`  
 
 If you already have an instance of OrderPortal running, you may want to check the [upgrade history](Upgrade-history) and [upgrade using these instructions](Upgrading-the-system).
