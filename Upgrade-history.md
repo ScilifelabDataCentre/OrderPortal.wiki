@@ -6,6 +6,8 @@ To upgrade the system, follow [these instructions](Upgrading-the-system).
 - Allow file input fields in forms.
 - Better error message when CouchDB is down.
 - A number of minor cleanups.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
 
 ### Version 2.5.6 (2016-09-05)
 
