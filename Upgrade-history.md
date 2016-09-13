@@ -1,8 +1,15 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
-### Version 2.5.8 (2016-09-05)
+### Version 2.5.7 (2016-09-13)
 
-- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.5.8).
+- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.5.7).
+- Allow file input fields in forms.
+- Better error message when CouchDB is down.
+- A number of minor cleanups.
+
+### Version 2.5.6 (2016-09-05)
+
+- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.5.6).
 - A number of minor fixes. The main improvement for admins is a new method for moving fields in a form. Files (documents) handling has also been improved to better allow uploading and using images.
 - Does not require loading CouchDB design documents.
 - No breaking changes to CouchDB data contents or format since previous versions.
