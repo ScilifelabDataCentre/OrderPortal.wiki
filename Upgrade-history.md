@@ -1,5 +1,12 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.6.0 (2016-09-14)
+
+- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.6.0).
+- Files attached to an order are copied when order is cloned.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.5.7 (2016-09-13)
 
 - The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.5.7).
