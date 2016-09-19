@@ -1,5 +1,13 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.6.2 (2016-09-19)
+
+- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.6.2).
+- Added multiselect field.
+- Bug fix for conditional field.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.6.1 (2016-09-15)
 
 - The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.6.1).
