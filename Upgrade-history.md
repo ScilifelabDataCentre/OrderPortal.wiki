@@ -1,11 +1,19 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.7.1 (2016-10-10)
+
+- The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.7.1).
+- Cleaned up some help texts, moved Markdown link to top of edit page.
+- Made URLs in JSON absolute.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.7.0 (2016-09-28)
 
 - The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.7.0).
 - Added field value processor framework.
-- Can be used to further check validity of input values, according to site-specific rules.
-- Intended to be used for extracting information from uploaded files, but this has not been attempted yet.
+  - Can be used to further check validity of input values, according to site-specific rules.
+  - Intended to be used for extracting information from uploaded files, but this has not been attempted yet.
 - Does not require loading CouchDB design documents.
 - No breaking changes to CouchDB data contents or format since previous versions.
 
