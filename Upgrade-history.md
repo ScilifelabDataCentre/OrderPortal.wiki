@@ -1,5 +1,12 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.8.0 (2016-10-13)
+
+- The new table field is for tabular input of many records of values. Currently only manual input.
+- A processor is a a piece of code that is executed for a field value when the order is saved. It is a Python class which must be installed in a plug-in fashion by the administrator (server access is required). Once installed, it may be used for any field in any form. If it detects any problem, it should raise a ValueError whose message will be shown by the order field value.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.7.1 (2016-10-10)
 
 - The release is [here](https://github.com/pekrau/OrderPortal/releases/tag/v2.7.1).
