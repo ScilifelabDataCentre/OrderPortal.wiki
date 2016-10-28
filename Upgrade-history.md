@@ -1,5 +1,11 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.8.3 (2016-10-25)
+
+- Fixed bug in messenger.py.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.8.2 (2016-10-25)
 
 - Skipped v2.8.1
