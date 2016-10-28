@@ -1,5 +1,11 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 2.8.4 (2016-10-28)
+
+- Search yielding one item redirects to it. Remove non-unique items from search results.
+- Does not require loading CouchDB design documents.
+- No breaking changes to CouchDB data contents or format since previous versions.
+
 ### Version 2.8.3 (2016-10-25)
 
 - Fixed bug in messenger.py.
