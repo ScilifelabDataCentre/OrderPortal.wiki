@@ -1,5 +1,10 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
+### Version 3.0.0 (2017-04-04)
+
+- Numerous bug fixes since last; should not affect the setup and function.
+- The site directory containing the site-specific files has been renamed and slightly reorganized. You may have to review your settings file.
+
 ### Version 2.8.4 (2016-10-28)
 
 - Search yielding one item redirects to it. Remove non-unique items from search results.
