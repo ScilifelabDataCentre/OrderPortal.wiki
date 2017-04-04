@@ -1,8 +1,8 @@
 1. The OrderPortal distribution.
    1. Download [the latest release](https://github.com/pekrau/OrderPortal/releases) from GitHub.
    2. Place in a directory which is present in your Python path (or adjust the path).
-   3. Create a **settings file** (YAML format) using the `example_settings.yaml` file as template. This file contains all site-specific configurations. If the server machine is called `xyz`, call the file `xyz.yaml` for simplicity, since the app will look for it by default. Otherwise you will have to specify the file name as a command-line option.
-   4. Create a site subdirectory to contain logo image file, data settings files, etc. The settings file must be edited to specify this site subdirectory.
+   3. Create a **settings file** (YAML format) using the `settings.yaml` file as template. This file contains all site-specific configurations. If the server machine's name is `xyz`, you may call the file `xyz.yaml` for simplicity, since the app will look for it by default.
+   4. Make a copy of the `site` directory and its contents, and modify according to your needs. For example, create your own logo images and status definitions. The settings file must be edited to specify this site subdirectory.
 
 2. Download and install the required third-party Python modules.
 
@@ -16,11 +16,11 @@
 
 6. Initialize the database and create the first admin user:
 
-    > `$ cd orderportal/scripts`  
-    > `$ python init_database.py`  
-    > `$ python create_admin.py`
+    > `$ cd orderportal`  
+    > `$ python scripts/init_database.py`  
+    > `$ python scripts/create_admin.py`
 
-7. Set up autostart of tornado server on system boot. Two sample scripts are provided: [etcinitd_orderportal.conf](../blob/master/orderportal/ngi/etcinitd_orderportal.conf) for SysV /etc/init.d, and [upstart_orderportal.conf](../blob/master/orderportal/ngi/upstart_orderportal.conf) for Ubuntu upstart. Choose the relevant one and adjust to fit your system.
+7. Set up autostart of tornado server on system boot. Two sample scripts are provided: [etcinitd_orderportal.conf](../blob/master/orderportal/site/etcinitd_orderportal.conf) for SysV /etc/init.d, and [upstart_orderportal.conf](../blob/master/orderportal/site/upstart_orderportal.conf) for Ubuntu upstart. Choose the relevant one and adjust to fit your system.
 
 8. Your outward-facing httpd server (e.g. Apache, nginx, or similar) must be set up to do proxy forward to the tornado server. Follow the instructions for your system.
 
