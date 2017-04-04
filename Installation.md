@@ -16,7 +16,7 @@
 
 6. Initialize the database and create the first admin user:
 
-    > `$ cd orderportal`  
+    > $ cd orderportal  
     > `$ python scripts/init_database.py`  
     > `$ python scripts/create_admin.py`
 
