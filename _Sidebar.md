@@ -4,6 +4,6 @@
     * [Upgrade history](Upgrade-history)
 * [Tutorial](Tutorial)
     * [Admin tutorial](Admin-tutorial)
-    * [API JSON](API---JSON)
+    * [API JSON](API-JSON)
 * [FAQ](FAQ)
 * [Documentation](Documentation)
