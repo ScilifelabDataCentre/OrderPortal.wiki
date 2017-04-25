@@ -1,10 +1,10 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system).
 
-### Version 3.0.1 (2017-04-25)
+### Version 3.0.2 (2017-04-25)
 
 - Account invoice input is now configurable for a site.
 - Better usage of DataTables output.
-- Numerous minor cleanups.
+- Numerous minor cleanups in source code.
 - No changes of database structure.
 
 ### Version 3.0.0 (2017-04-04)
