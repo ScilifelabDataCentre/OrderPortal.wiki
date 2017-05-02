@@ -1,5 +1,16 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system). The releases can be found [here](https://github.com/pekrau/OrderPortal/releases).
 
+### Version 3.2.0 (2017-05-02)
+
+- Better display of news and events. Separate pages for listing of all such.
+- No changes of database structure.
+
+### Version 3.1.2 (2017-04-27)
+
+- Implemented CSV and ZIP outputs for order and orders list.
+- Modified JSON for order and order list. Some of these changes are not backwards compatible, so may require modifications in calling scripts.
+- No changes of database structure.
+
 ### Version 3.0.2 (2017-04-25)
 
 - Account invoice input is now configurable for a site.
