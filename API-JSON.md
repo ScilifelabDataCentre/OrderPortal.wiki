@@ -1,4 +1,4 @@
-It is possible to read account and order data using an application programming interface (API) that works with JSON. Currently, only admin accounts can do this.
+It is possible to read account and order data using an application programming interface (API) that works with JSON. Access privileges are the same as for the web interface.
 
 The pages having a link ![](../raw/master/orderportal/static/json.png) `JSON` can be downloaded in JSON format.
 
