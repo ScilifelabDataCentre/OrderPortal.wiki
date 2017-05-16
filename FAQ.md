@@ -2,7 +2,7 @@ Frequently asked questions.
 
 ### Can email address of an account be changed?
 
-Short answer: No. The email address is the identifier of the account.
+No. The email address is the identifier of the account.
 
 However: The user should create a new account using the new email address. The admin can then change the
 ownership of current orders to the new account. This must be done by editing each order. Alternatively, the user 
