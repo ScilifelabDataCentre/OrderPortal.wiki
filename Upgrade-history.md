@@ -1,5 +1,10 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system). The releases can be found [here](https://github.com/pekrau/OrderPortal/releases).
 
+### Version 3.3.3 (2017-06-02)
+
+- Fixed proper error response for API login attempt
+- No changes of database structure.
+
 ### Version 3.2.1 (2017-05-05)
 
 - Fixed zipfile issue under Python 2.6
