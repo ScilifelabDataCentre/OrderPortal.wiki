@@ -1,5 +1,9 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system). The releases can be found [here](https://github.com/pekrau/OrderPortal/releases).
 
+### Version 3.3.4 (2017-06-08)
+
+- Order messages now in database, rather than config file.
+- The database must be updated by running `load_order_messages.py`
 ### Version 3.3.3 (2017-06-02)
 
 - Fixed proper error response for API login attempt
