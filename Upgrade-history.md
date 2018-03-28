@@ -1,5 +1,10 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system). The releases can be found [here](https://github.com/pekrau/OrderPortal/releases).
 
+### Version 3.3.16 (2018-03-28)
+
+- Cleanup of initialization scripts.
+- Various minor fixes.
+
 ### Version 3.3.6 (2017-06-14)
 
 - Fixed bug with error message when attempting to set new password.
