@@ -17,8 +17,8 @@
 6. Initialize the database and create the first admin user:
 
     > `$ cd orderportal`  
-    > `$ python scripts/init_database.py`  
-    > `$ python scripts/create_admin.py`
+    > `$ python init/init_database.py`  
+    > `$ python init/create_admin.py`
 
 7. Set up autostart of tornado server on system boot. Two sample scripts are provided: [etcinitd_orderportal.conf](../blob/master/orderportal/site/etcinitd_orderportal.conf) for SysV /etc/init.d, and [upstart_orderportal.conf](../blob/master/orderportal/site/upstart_orderportal.conf) for Ubuntu upstart. Choose the relevant one and adjust to fit your system.
 
