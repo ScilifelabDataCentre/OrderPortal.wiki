@@ -9,8 +9,8 @@
 2. Place the distribution directory tree where it can be found in your Python path, or adjust your Python path 
    in e.g. your `.bashrc` file.
 
-      PYTHONPATH="${PYTHONPATH}:${HOME}/OrderPortal"
-      export PYTHONPATH
+      > `PYTHONPATH="${PYTHONPATH}:${HOME}/OrderPortal"`
+      > `export PYTHONPATH`
 
    3. Create a **settings file** (YAML format) using the `settings.yaml` file as template. This file contains all site-specific configurations. If the server machine's name is `xyz`, you may call the file `xyz.yaml` for simplicity, since the app will look for it by default.
    4. Make a copy `my-site` of the `site` directory and its contents, and modify according to your needs. For example, create your own logo images and status definitions. The settings file must be edited to specify this `my-site` subdirectory.
