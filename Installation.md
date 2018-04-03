@@ -24,7 +24,8 @@
     Modify the contents according to your needs. For example, create your own logo images and status definitions, or add more status icons.
 
 4. Create a YAML settings file using the `settings.yaml` file as template. This file contains all site-specific configurations. The app will by default try to use a settings file called If the server machine's name is `xyz`, you may call the file `xyz.yaml`, since the app will look for such a file by default.
-    Modify the settings file according to your needs. In particular, ensure that the correct 
+
+    Modify the settings file according to your needs. In particular, ensure that the other YAML files specified in the settings file exist and have been modified according to your needs.
 
 2. Download and install the required third-party Python modules.
 
