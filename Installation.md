@@ -1,10 +1,10 @@
-1. Get the OrderPortal source and files using one of the following:
+1. Get the OrderPortal source and files using one of the following alternatives:
    1. Download [the latest release](https://github.com/pekrau/OrderPortal/releases) from GitHub.
    2. Clone the original GitHub repo.
 
       ```$ git clone https://github.com/pekrau/OrderPortal.git```
 
-   3. Fork the original GitHub repo, and then do clone, as in 2 above.
+   3. Fork the original GitHub repo, and then do clone, as in ii above.
 
 2. Place the distribution directory tree where it can be found in your Python path, or adjust your Python path 
    in e.g. your `.bashrc` file.
@@ -14,8 +14,17 @@
       export PYTHONPATH
       ```
 
-   3. Create a **settings file** (YAML format) using the `settings.yaml` file as template. This file contains all site-specific configurations. If the server machine's name is `xyz`, you may call the file `xyz.yaml` for simplicity, since the app will look for it by default.
-   4. Make a copy `my-site` of the `site` directory and its contents, and modify according to your needs. For example, create your own logo images and status definitions. The settings file must be edited to specify this `my-site` subdirectory.
+3. Make a copy `my-site` of the `site` directory and its contents.
+
+    ```
+    $ cd ~/OrderPortal/orderportal
+    $ cp -r site my-site
+    ```
+
+    Modify the contents according to your needs. For example, create your own logo images and status definitions, or add more status icons.
+
+4. Create a YAML settings file using the `settings.yaml` file as template. This file contains all site-specific configurations. The app will by default try to use a settings file called If the server machine's name is `xyz`, you may call the file `xyz.yaml`, since the app will look for such a file by default.
+    Modify the settings file according to your needs. In particular, ensure that the correct 
 
 2. Download and install the required third-party Python modules.
 
