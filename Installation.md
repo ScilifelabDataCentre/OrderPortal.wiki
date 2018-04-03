@@ -1,6 +1,17 @@
-1. The OrderPortal distribution.
-   1. Download [the latest release](https://github.com/pekrau/OrderPortal/releases) from GitHub, or clone the original GitHub repo; optionally a forked repo.
-   2. Place the distribution directory tree where it can be found in your Python path, or adjust your Python path.
+1. Get the OrderPortal source and files using one of the following:
+   1. Download [the latest release](https://github.com/pekrau/OrderPortal/releases) from GitHub.
+   2. Clone the original GitHub repo.
+
+      `$ git clone https://github.com/pekrau/OrderPortal.git`
+
+   3. Fork the original GitHub repo, and then do clone, as in 2 above.
+
+2. Place the distribution directory tree where it can be found in your Python path, or adjust your Python path 
+   in e.g. your `.bashrc` file.
+
+      PYTHONPATH="${PYTHONPATH}:${HOME}/OrderPortal"
+      export PYTHONPATH
+
    3. Create a **settings file** (YAML format) using the `settings.yaml` file as template. This file contains all site-specific configurations. If the server machine's name is `xyz`, you may call the file `xyz.yaml` for simplicity, since the app will look for it by default.
    4. Make a copy `my-site` of the `site` directory and its contents, and modify according to your needs. For example, create your own logo images and status definitions. The settings file must be edited to specify this `my-site` subdirectory.
 
