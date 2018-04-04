@@ -27,7 +27,14 @@
 
     Modify the settings file according to your needs. In particular, ensure that the other YAML files specified in the settings file exist and have been modified according to your needs.
 
-2. Download and install the required third-party Python modules.
+2. Download and install the required third-party Python modules:
+
+    ```
+    $ pip install tornado
+    $ pip install couchdb
+    $ pip install pyyaml
+    $ pip install markdown
+    ```
 
 3. **Note**: The jQuery, Bootstrap and Datatables files (CSS and Javascript) need no longer be installed locally. The default is to use the recommended Content Delivery Network (CDNs) for these.
 
