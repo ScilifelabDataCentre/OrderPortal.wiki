@@ -18,7 +18,7 @@
 
     Do not change the original files! Make copies of them giving site-specific names. In this way, when you pull new distributions from GitHub, your changes will not be overwritten.
 
-4. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. 
+4. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. Edit it according to your needs.
 
 5. Download and install the required third-party Python modules:
 
