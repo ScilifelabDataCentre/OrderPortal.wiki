@@ -18,16 +18,7 @@
 
     Do not change the original files! Make copies of them giving site-specific names. In this way, when you pull new distributions from GitHub, your changes will not be overwritten.
 
-4. Create a YAML settings file using the `settings.yaml` file as template. This file contains all site-specific configurations. The web app will try to find a settings file called, in order:
-    1. `{hostname}.yaml`
-    2. `default.yaml`
-    3. `settings.yaml`
-
-    The value of `{hostname}` can be found by
-
-    ```
-    $ python -c "import socket; print socket.gethostname().split('.')[0]"
-    ```
+4. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. 
 
 5. Download and install the required third-party Python modules:
 
