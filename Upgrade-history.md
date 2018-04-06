@@ -1,5 +1,9 @@
 To upgrade the system, follow [these instructions](Upgrading-the-system). The releases can be found [here](https://github.com/pekrau/OrderPortal/releases).
 
+### Version 3.3.18 (2018-04-06)
+
+- Simplified settings file path default: Now always `settings.yaml`. **NOTE**: May require change in your installation.
+
 ### Version 3.3.16 (2018-03-28)
 
 - Cleanup of initialization scripts.
