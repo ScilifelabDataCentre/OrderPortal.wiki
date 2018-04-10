@@ -28,7 +28,9 @@
 
 8. Install the CouchDB system.
    1. Create the database within CouchDB to hold the data, e.g. `orderportal_ngi`
-   2. If required, set account name and password for the CouchDB account to use. The  `settings.yaml` file must contain this information.
+   2. Create the user account for interacting with the CouchDB database and set its password.
+   3. Set the user account to be both admin and user of the specific CouchDB database. This will disallow the so-called admin party mode for the CouchDB database.
+   2. The `DB_SERVER` variable in the `settings.yaml` file is the URL for connecting to the CouchDB database. It must contain the user account and password: `http://user-account:password@localhost:5984/
 
 9. Initialize the database and create the first admin user:
 
