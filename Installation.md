@@ -14,10 +14,10 @@
       export PYTHONPATH
       ```
 
-3. The site` directory contains the files that you may want to create modified versions of for your site. This includes icons for your web site.
+3. The `site` directory contains files that may be tailored to your site. The files include order status and transitions definitions, icons, and message templates.
 
-    Do not change the original files! Make copies of them giving site-specific names. In this way, when you pull new distributions from GitHub, your changes will not be overwritten.
-
+   Make your own copy of this directory and set the variable `SITE_DIR` in your `settings.yaml` file to point to that directory. The files in the original `site` directory are liable to changes when pulling new distributions from GitHub.
+ 
 4. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. Edit it according to your needs.
 
 5. Download and install the required third-party Python modules:
