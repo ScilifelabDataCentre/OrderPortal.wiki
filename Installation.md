@@ -2,9 +2,9 @@
    1. Download [the latest release](https://github.com/pekrau/OrderPortal/releases) from GitHub.
    2. Clone the original GitHub repo.
 
-      ```$ git clone https://github.com/pekrau/OrderPortal.git```
+      ```$ git clone https://github.com```
 
-   3. Fork the original GitHub repo, and then do clone, as in ii above.
+   3. Fork the original GitHub repo, and then do clone, as in `ii` above.
 
 2. Place the distribution directory tree where it can be found in your Python path, or adjust your Python path 
    in e.g. your `.bashrc` file.
@@ -24,11 +24,11 @@
 
 6. **Note**: The jQuery, Bootstrap and Datatables files (CSS and Javascript) do not need to be installed locally. The default is to use the recommended Content Delivery Network (CDNs) for these.
 
-7. Create the log and backup directories, and state their file paths in the settings file.
+7. Create the log and backup directories, and state their file paths in the `settings.yaml` file.
 
 8. Install the CouchDB system.
    1. Create the database within CouchDB to hold the data, e.g. `orderportal_ngi`
-   2. If required, set account name and password for the CouchDB account to use. The OrderPortal settings file must contain this information.
+   2. If required, set account name and password for the CouchDB account to use. The  `settings.yaml` file must contain this information.
 
 9. Initialize the database and create the first admin user:
 
