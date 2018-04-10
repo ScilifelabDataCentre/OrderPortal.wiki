@@ -14,20 +14,13 @@
       export PYTHONPATH
       ```
 
-3. The `site` directory contains files that may be tailored to your site. The files include order status and transitions definitions, icons, and message templates.
+3. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. Edit it according to your needs.
+
+4. The `site` directory contains files that may be tailored to your site. The files include order status and transitions definitions, icons, and message templates.
 
    Make your own copy of this directory and set the variable `SITE_DIR` in your `settings.yaml` file to point to that directory. The files in the original `site` directory are liable to changes when pulling new distributions from GitHub.
  
-4. Create a YAML settings file `settings.yaml` from the `settings_template.yaml` file. This file contains all site-specific configurations. Edit it according to your needs.
-
-5. Download and install the required third-party Python modules:
-
-    ```
-    $ pip install tornado
-    $ pip install couchdb
-    $ pip install pyyaml
-    $ pip install markdown
-    ```
+5. Download and install the required third-party Python modules; see the `requirements.txt` file.
 
 6. **Note**: The jQuery, Bootstrap and Datatables files (CSS and Javascript) do not need to be installed locally. The default is to use the recommended Content Delivery Network (CDNs) for these.
 
