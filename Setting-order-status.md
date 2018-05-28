@@ -13,3 +13,6 @@ First, obtain the JSON data for the order:
 Next, pick out the URL for the status transition you wish to perform, and do a HTTP POST to it with an empty body:
 
     url = data['transitions']['closed']['href']
+    response = requests.post(url, headers=headers)
+
+The response contains the JSON for the order.
