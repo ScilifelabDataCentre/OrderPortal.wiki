@@ -9,3 +9,4 @@ There are a number of sample scripts showing various interactions with the API. 
 - [Getting order data](Getting-order-data)
 - [Setting the order status](Setting-order-status)
 - [Uploading an order report](Uploading-an-order-report)
+- [Editing an order](Editing-an-order)
