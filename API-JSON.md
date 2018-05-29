@@ -6,7 +6,7 @@ The account to be used for API interactions must have its API key set. That key 
 
 There are a number of sample scripts showing various interactions with the API. Please note that the example script uses the third-party module `requests` (see [here](http://docs.python-requests.org/en/master/)) which is much nicer to work with than the standard `urllib` module.
 
-- [Getting order data](Getting-order-data)
-- [Setting the order status](Setting-order-status)
-- [Uploading an order report](Uploading-an-order-report)
-- [Editing an order](Editing-an-order)
+- [Get order data](Get-order-data)
+- [Set the order status](Set-order-status)
+- [Upload an order report](Upload-an-order-report)
+- [Edit an order](Edit-an-order)
