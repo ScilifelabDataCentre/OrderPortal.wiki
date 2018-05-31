@@ -1,6 +1,6 @@
 There is an application programming interface (API) using JSON.
 
-The web pages having a link ![](../raw/master/orderportal/static/json.png) `JSON` can be downloaded in JSON format.
+The web pages having a link ![](../raw/master/orderportal/static/json.png) `JSON` which leads to the JSON format representation of the entity in the page.
 
 The account to be used for API interactions must have its API key set. That key provides authentication for programmatic access to the API. Set it by checking the box in the **edit page** of your account. The user identified by the API key has the same privileges in the API as in the web interface.
 
