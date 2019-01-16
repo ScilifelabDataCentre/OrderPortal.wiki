@@ -4,4 +4,3 @@
     * [API JSON](API-JSON)
 * [FAQ](FAQ)
 * [Documentation](Documentation)
-* [Upgrade history](Upgrade-history)
