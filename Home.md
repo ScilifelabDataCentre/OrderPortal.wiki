@@ -1,5 +1,7 @@
 The OrderPortal system is for users (researchers) to place orders of work to be done by a facility (lab).
 
+A demo site is available at [https://orderportal.scilifelab.se/](https://orderportal.scilifelab.se/).
+
 * The facility sets up forms, which are templates for orders.
 * The user creates an account in the system. The user's email address is the username for the account.
 * The user creates an order from a template, and fills in the fields in it.
