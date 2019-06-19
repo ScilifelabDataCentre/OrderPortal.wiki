@@ -1,4 +1,4 @@
-* [Home](/pekrau/OrderPortal/wiki)
+* [Overview](/pekrau/OrderPortal/wiki)
 * [Tutorial](Tutorial)
     * [Admin tutorial](Admin-tutorial)
     * [API JSON](API-JSON)
